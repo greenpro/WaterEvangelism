@@ -6,11 +6,12 @@ export class LangList
     private https: string = "https://"
     private w3:    string = this.https + "www."
 
-    private glow:    string = this.w3 + "glowonline.org/digital/"
-    private amazing: string = this.w3 + "amazingfacts.org/"
-    private hope:    string = this.https + "hopetv."
-    private egw:     string = this.https + "egwwritings.org/read?panels=p"
-    private yt:      string = this.w3 + "youtube.com/playlist?list=PL"
+    private glow:     string = this.w3 + "glowonline.org/digital/"
+    private amazing:  string = this.w3 + "amazingfacts.org/"
+    private hope:     string = this.https + "hopetv.org/"
+    private threeabn: string = this.https + "3abnplus.tv/programs/"
+    private egw:      string = this.https + "egwwritings.org/read?panels=p"
+    private yt:       string = this.w3 + "youtube.com/playlist?list=PL"
 
     // {country code}_{language code}
 
@@ -46,15 +47,15 @@ export class LangList
                                 check:   this.br_pt.check }
 
     private fr_fr: Language = { text:    "French / Français",         icon:      "france.png",
-                                primary: this.amazing + "fr/accueil", alternate: this.https + "hcf.tv",
+                                primary: this.https + "hcf.tv", alternate: this.threeabn + "live-zlkx_icwxme",
                                 check:   CheckLocation.AmazingFacts }
 
     private gr_de: Language = { text:    "German / Deutsch", icon:        "germany.png",
                                 primary: this.hope + "de",   alternate:   this.amazing + "de/startseite",
                                 check:   CheckLocation.HopeChannel }
 
-    private ru_ru:  Language = { text:    "Russian / Русский",                                            icon:      "russia.png",
-                                 primary: this.amazing + "ru/%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%b0%d1%8f", alternate: this.hope + "ru",
+    private ru_ru:  Language = { text:    "Russian / Русский", icon:      "russia.png",
+                                 primary: this.hope + "ru",    alternate: this.w3 + "3angels.ru/",
                                  check:   CheckLocation.AmazingFacts }
     private ru_alt: Language = { text:    "Altay / Алтай",              icon:      this.ru_ru.icon,
                                  primary: this.egw + "12111.2&index=0", alternate: this.ru_ru.alternate,
@@ -317,6 +318,7 @@ export class LangList
         false, // glow
         false, // amazing facts
         false, // hope channel
+        false, // threeabn
         false, // egw
         true,  // youtube
     ]

@@ -11,6 +11,7 @@ export enum CheckLocation {
     Glow = 0,
     AmazingFacts,
     HopeChannel,
+    ThreeABN,
     EGW,
     Youtube
 }
