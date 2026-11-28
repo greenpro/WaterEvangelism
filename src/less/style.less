@@ -1,40 +1,4 @@
-@color_mainBg:             #2D92B8;
-@color_titleBg:            #40DFAF;
-@color_mottoBg:            #FFDE95;
-@color_border:             #000000;
-@color_links:              #000000;
-@color_buttonInactiveBg:   #FFB777;
-@color_buttonInactiveText: #888888; 
-@color_buttonBg:           #F88747;
-@color_buttonText:         #000000;
-@color_sectionBg:          #9ADFF8;
-@color_sectionTitle:       #FFFFFF;
-@color_sectionFooter:      @color_sectionTitle;
-@color_footer:             @color_sectionTitle;
-
-@border_width: 4px;
-@border_width_title: 0px 0px @border_width 0px;
-@border_width_footer: @border_width 0px 0px 0px;
-
-@border_radius: 30px;
-@border_radius_inner: 26px;
-@border_radius_small: 15px;
-
-@pad_marg_standard: 30px;
-@pad_subtitle: (@pad_marg_standard / 3);
-@pad_small: 10pt;
-@margin_side_title: ((@width_full - @width_title) / 2);
-
-@width_full: 100%;
-@width_title: 80%;
-@width_menu: 30%;
-
-@font_size_h1: 60pt;
-@font_size_h2: (@font_size_h1 / 1.5);
-@font_size_h3: (@font_size_h1 / 2);
-@font_size_h4: (@font_size_h1 / 2.5);
-@font_size_h5: (@font_size_h1 / 4);
-@font_size_h6: (@font_size_h1 / 6);
+@import "standards.less";
 
 html {
     font-family: "Saira", sans-serif;
@@ -137,6 +101,18 @@ button {
     padding-left: 27pt;
 }
 
+.selection {
+    margin: 10px;
+    text-align: center;
+    height: 375px;
+    width: 375px;
+}
+
+.selection-icon {
+    max-width: 300px;
+    max-height: 200px;
+}
+
 .section {
     background-color: @color_sectionBg;
     border-color: @color_border;
@@ -172,32 +148,6 @@ button {
     }
 }
 
-.event {
-    width: 325px;
-
-    .img-box {
-        width: 200px;
-        height: 200px;
-        margin: 0 auto;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        background-color: @color_sectionTitle;
-        box-sizing: border-box;
-    }
-    
-    .event-icon {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-    }
-
-    .section-title {
-        font-size: @font_size_h4;
-    }
-}
-
-
 footer {
     color: @color_footer;
     margin-top: 45px;
@@ -213,121 +163,11 @@ ul{
     }
 }
 
-.flag-icon {
-    max-width: 300px;
-    max-height: 200px;
-}
-
 .flex-container {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-}
-
-.language-panel {
-    display: grid;
-    grid-template-rows: 0fr;
-    transition: grid-template-rows 0.5s ease;
-
-    &.is-open {
-        grid-template-rows: 1fr;
-    }
-
-    > .flex-container {
-        min-height: 0;
-        overflow: hidden;
-    }
-}
-
-.language-selection {
-    margin: 10px;
-    text-align: center;
-    height: 375px;
-    width: 375px;
-}
-
-.map {
-    aspect-ratio: 2/1;
-
-    .map-frame {
-        border-radius: @border_radius_inner;
-        border-color: @color_border;
-        border-style: solid;
-        overflow: hidden;
-        aspect-ratio: 2/1;
-        padding: 0px;
-        box-sizing: border-box;
-
-        gmp-map {
-            height: 100%;
-        }
-    }
-}
-
-#location-div {
-    position: relative;
-    aspect-ratio: 2/1;
-    box-sizing: border-box;
-    overflow: hidden;
-    border-radius: @border_radius_inner;
-    border: @border_width solid @color_border;
-    background-color: @color_sectionBg;
-    margin: 0px 3% 40px 3%;
-}
-
-#location-div {
-    &::before,
-    &::after {
-        content: "";
-        position: absolute;
-        z-index: 1;
-        left: 0;
-        right: 0;
-        height: 55px;
-        pointer-events: none;
-    }
-
-    &::before {
-        top: 0;
-        background: linear-gradient(to bottom, @color_sectionBg, fade(@color_sectionBg, 0%));
-    }
-
-    &::after {
-        bottom: 0;
-        background: linear-gradient(to top, @color_sectionBg, fade(@color_sectionBg, 0%));
-    }
-}
-
-#locations {
-    position: absolute;
-    inset: 0;
-    overflow-y: auto;
-    box-sizing: border-box;
-    margin: 0px 0px 0px 30px;
-    padding: 30px;
-}
-
-.num-table {
-    width: @width_full;
-    border-collapse: collapse;
-    
-    td {
-        width: 12.5%;
-        font-size: 18pt;
-    }
-
-    :last-child {
-        width: 18pt;
-    }
-
-    .num-name {
-        text-align: right;
-    }
-
-    .num-num {
-        text-align: left;
-    }
 }
 
 .fa-caret-down,

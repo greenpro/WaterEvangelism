@@ -32,36 +32,48 @@ function toggleMenu() {
 }
 async function renderMenu() {
     await Utilities.DocumentReady();
-    var title = document.title;
+    var path = window.location.pathname;
     var home = "";
-    var volunteer = "";
+    var cities = "";
     var kc = "";
     var other = "";
     var days = "";
-    var language = "";
+    var ministries = "";
+    var water = "";
+    var foodpantry = "";
     var contact = "";
     var hrefPrefix = "";
-    if (title.includes("Kansas")) {
+    if (path.includes("cities.html")) {
+        cities = "button-inactive";
+        hrefPrefix = "../";
+    }
+    else if (path.includes("kc.html")) {
         kc = "button-inactive";
         hrefPrefix = "../";
     }
-    else if (title.includes("Other")) {
+    else if (path.includes("other.html")) {
         other = "button-inactive";
         hrefPrefix = "../";
     }
-    else if (title.includes("Info")) {
-        volunteer = "button-inactive";
+    else if (path.includes("ministries.html")) {
+        ministries = "button-inactive";
+        hrefPrefix = "../";
     }
-    else if (title.includes("40")) {
+    else if (path.includes("water-evangelism.html")) {
+        water = "button-inactive";
+        hrefPrefix = "../";
+    }
+    else if (path.includes("food-pantry.html")) {
+        foodpantry = "button-inactive";
+        hrefPrefix = "../";
+    }
+    else if (path.includes("40days.html")) {
         days = "button-inactive";
     }
-    else if (title.includes("Language")) {
-        language = "button-inactive";
-    }
-    else if (title.includes("Contact")) {
+    else if (path.includes("contact.html")) {
         contact = "button-inactive";
     }
-    else {
+    else if (path.includes("index.html")) {
         home = "button-inactive";
     }
     var menudiv = document.getElementById("menu-div");
@@ -74,7 +86,7 @@ async function renderMenu() {
                                  <button class=\"button-top " + home + "\" onclick=\"location.href='" + hrefPrefix + "index.html'\">\
                                      Home\
                                  </button>\
-                                 <button class=\"" + volunteer + "\" onclick=\"location.href='" + hrefPrefix + "volunteerInfo.html'\">\
+                                 <button class=\"" + cities + "\" onclick=\"location.href='" + hrefPrefix + "cities/cities.html'\">\
                                      Volunteer Info\
                                  </button>\
                                  <button class=\"button-tabbed " + kc + "\" onclick=\"location.href='" + hrefPrefix + "cities/kc.html'\">\
@@ -86,8 +98,14 @@ async function renderMenu() {
                                  <button class=\"" + days + "\" onclick=\"location.href='" + hrefPrefix + "40days.html'\">\
                                      40 Days of Prayer\
                                  </button>\
-                                 <button class=\"" + language + "\" onclick=\"location.href='" + hrefPrefix + "glow.html'\">\
-                                     Evangelism Languages\
+                                 <button class=\"" + ministries + "\" onclick=\"location.href='" + hrefPrefix + "ministries/ministries.html'\">\
+                                     Ministries\
+                                 </button>\
+                                 <button class=\"button-tabbed " + water + "\" onclick=\"location.href='" + hrefPrefix + "ministries/water-evangelism.html'\">\
+                                     Water Evangelism\
+                                 </button>\
+                                 <button class=\"button-tabbed " + foodpantry + "\" onclick=\"location.href='" + hrefPrefix + "ministries/food-pantry.html'\">\
+                                     Food Pantry\
                                  </button>\
                                  <button class=\"button-bottom " + contact + "\" onclick=\"location.href='" + hrefPrefix + "contact.html'\">\
                                      Contact\

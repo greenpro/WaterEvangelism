@@ -1,0 +1,18 @@
+@import "style.less";
+
+
+.language-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.5s ease;
+
+    &.is-open {
+        grid-template-rows: 1fr;
+    }
+
+    > .flex-container {
+        min-height: 0;
+        overflow: hidden;
+    }
+}
+

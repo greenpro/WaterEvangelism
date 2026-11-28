@@ -19,6 +19,15 @@ class LanguageSelection {
             return language.primary;
         }
     }
+    buttonConstruct(languageKey, language) {
+        return "<div id='" + languageKey + "' class='flex-item'>" +
+            "<button class='button-stand-alone selection' onclick=\"location.href='" + this.redirect(language) + "'\">" +
+            "<img src='../countries/" + language.icon + "' class='selection-icon' />" +
+            "<br />" +
+            language.text +
+            "</button>" +
+            "</div>";
+    }
     async languagePopulate() {
         var container = document.getElementById("contenents");
         if (!container) {
@@ -47,13 +56,7 @@ class LanguageSelection {
             }
             for (let languageKey in contenent.languages) {
                 var language = contenent.languages[languageKey];
-                contenentDiv.innerHTML += "<div id='" + languageKey + "' class='flex-item'>" +
-                    "<button class='button-stand-alone language-selection' onclick=\"location.href='" + this.redirect(language) + "'\">" +
-                    "<img src='countries/" + language.icon + "' class='flag-icon' />" +
-                    "<br />" +
-                    language.text +
-                    "</button>" +
-                    "</div>";
+                contenentDiv.innerHTML += this.buttonConstruct(languageKey, language);
             }
         }
     }
@@ -82,13 +85,7 @@ class LanguageSelection {
         if (contenentDiv == null) {
             return;
         }
-        contenentDiv.innerHTML += "<div id='" + languageKey + "' class='flex-item'>" +
-            "<button class='button-stand-alone language-selection' onclick='location.href='" + this.redirect(language) + "'>" +
-            "<img src='countries/" + language.icon + "' class='flag-icon' />" +
-            "<br />" +
-            language.text +
-            "</button>" +
-            "</div>";
+        contenentDiv.innerHTML += this.buttonConstruct(languageKey, language);
     }
     static toggleContenent(key) {
         var langs = document.getElementById(key);

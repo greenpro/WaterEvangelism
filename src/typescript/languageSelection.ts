@@ -29,6 +29,17 @@ export class LanguageSelection
         }
     }
 
+    private buttonConstruct(languageKey: string, language: Language): string
+    {
+        return "<div id='" + languageKey + "' class='flex-item'>" +
+                                   "<button class='button-stand-alone selection' onclick=\"location.href='" + this.redirect(language) + "'\">" +
+                                   "<img src='../countries/" + language.icon + "' class='selection-icon' />" +
+                                   "<br />" +
+                                   language.text +
+                                   "</button>" +
+                                   "</div>"
+    }
+
     private async languagePopulate()
     {
         var container = document.getElementById("contenents")
@@ -67,13 +78,7 @@ export class LanguageSelection
             for (let languageKey in contenent.languages)
             {
                 var language = contenent.languages[languageKey]
-                contenentDiv.innerHTML += "<div id='" + languageKey + "' class='flex-item'>" +
-                                           "<button class='button-stand-alone language-selection' onclick=\"location.href='" + this.redirect(language) + "'\">" +
-                                           "<img src='countries/" + language.icon + "' class='flag-icon' />" +
-                                           "<br />" +
-                                           language.text +
-                                           "</button>" +
-                                           "</div>"
+                contenentDiv.innerHTML += this.buttonConstruct(languageKey, language)
             }
         }
     }
@@ -116,13 +121,7 @@ export class LanguageSelection
             return
         }
 
-        contenentDiv.innerHTML += "<div id='" + languageKey + "' class='flex-item'>" +
-                                  "<button class='button-stand-alone language-selection' onclick='location.href='" + this.redirect(language) + "'>" +
-                                  "<img src='countries/" + language.icon + "' class='flag-icon' />" +
-                                  "<br />" +
-                                  language.text +
-                                  "</button>" +
-                                  "</div>"
+        contenentDiv.innerHTML += this.buttonConstruct(languageKey, language)
     }
 
 
