@@ -121,6 +121,29 @@ async function renderMenu() {
     }
 }
 renderMenu();
+async function initWaveCanvas() {
+    await Utilities.DocumentReady();
+    var elements = Array.from(document.getElementsByClassName("wave-canvas"));
+    for (var element of elements) {
+        var context = element?.getContext("2d");
+        if (!element || !context) {
+            return;
+        }
+        var height = element.clientHeight;
+        var width = element.clientWidth;
+        element.height = height;
+        element.width = width;
+        context.fillStyle = "#89CEE7";
+        context.beginPath();
+        context.moveTo(0, height * 0.5);
+        context.bezierCurveTo(width * 0.5, height * 0.25, width * 0.5, height * 0.75, width, height * 0.5);
+        context.lineTo(width, height);
+        context.lineTo(0, height);
+        context.lineTo(0, height * 0.5);
+        context.fill();
+    }
+}
+initWaveCanvas();
 // support chat
 var _support = _support || { 'ui': {}, 'user': {} };
 _support['account'] = '37857738-2260-11f1-86ed-7cd30aca5428';

@@ -53,6 +53,8 @@ button {
   margin: 0px 3% 40px 3%;
   font-size: 20pt;
   align-items: center;
+  position: relative;
+  isolation: isolate;
 }
 .section .section-title {
   background-color: #FFFFFF;
@@ -74,6 +76,15 @@ button {
   margin: 30px -30px -30px -30px;
   padding: 20px;
   font-size: 10pt;
+}
+.section .wave-canvas {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  border-radius: 26px;
+  height: 100%;
+  width: 100%;
 }
 .flex-container {
   display: flex;
@@ -259,6 +270,7 @@ button {
 }
 #menu-div {
   position: relative;
+  z-index: 2;
   margin-left: 3%;
 }
 #menu-div #menu {
@@ -292,6 +304,6 @@ html {
 ul li {
   list-style-image: url("../waterbottle.png");
   margin-bottom: 24pt;
-  font-size: 30pt;
+  font-size: 24pt;
   margin-left: 24pt;
 }

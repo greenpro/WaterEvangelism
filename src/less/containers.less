@@ -22,6 +22,8 @@
     margin: 0px 3% 40px 3%;
     font-size: 20pt;
     align-items: center;
+    position: relative;
+    isolation: isolate;
 
     .section-title {
         background-color: @color_sectionTitle;
@@ -44,6 +46,16 @@
         margin: @pad_marg_standard -@pad_marg_standard -@pad_marg_standard -@pad_marg_standard;
         padding: 20px;
         font-size: @font_size_h6;
+    }
+
+    .wave-canvas {
+        position: absolute;
+        z-index: -1;
+        top: 0;
+        left: 0;
+        border-radius: @border_radius_inner;
+        height: 100%;
+        width: 100%;
     }
 }
 

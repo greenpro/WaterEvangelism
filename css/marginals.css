@@ -26,6 +26,7 @@
 }
 #menu-div {
   position: relative;
+  z-index: 2;
   margin-left: 3%;
 }
 #menu-div #menu {
