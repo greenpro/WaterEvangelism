@@ -30,7 +30,7 @@ class Events {
             },
             "fair": {
                 name: "Johnson County Fair 2026",
-                icon: "fair.jpg",
+                icon: "fair.png",
                 bottles: 1921,
                 total: 70,
                 unique: 52,
@@ -38,7 +38,7 @@ class Events {
             },
             "soccer": {
                 name: "Soccer Tournament 2026",
-                icon: "soccer.bmp",
+                icon: "soccer.png",
                 bottles: 10000,
                 total: 407,
                 unique: 304,
