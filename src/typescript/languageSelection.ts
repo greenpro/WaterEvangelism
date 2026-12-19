@@ -1,6 +1,8 @@
-//import { LangList } from "./languages"
-//import { Utilities } from "./globalFunctions"
-//import {Contenent, Language} from "./typeDefs"
+import {Contenent, Language} from "./typeDefs"
+
+declare const LangList: typeof import("./languages").LangList
+
+declare const Utilities: typeof import("./globalFunctions").Utilities
 
 export class LanguageSelection 
 {

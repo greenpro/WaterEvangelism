@@ -6,8 +6,9 @@ var CheckLocation;
     CheckLocation[CheckLocation["Glow"] = 0] = "Glow";
     CheckLocation[CheckLocation["AmazingFacts"] = 1] = "AmazingFacts";
     CheckLocation[CheckLocation["HopeChannel"] = 2] = "HopeChannel";
-    CheckLocation[CheckLocation["EGW"] = 3] = "EGW";
-    CheckLocation[CheckLocation["Youtube"] = 4] = "Youtube";
+    CheckLocation[CheckLocation["ThreeABN"] = 3] = "ThreeABN";
+    CheckLocation[CheckLocation["EGW"] = 4] = "EGW";
+    CheckLocation[CheckLocation["Youtube"] = 5] = "Youtube";
 })(CheckLocation || (exports.CheckLocation = CheckLocation = {}));
 class MenuButton {
     constructor() {

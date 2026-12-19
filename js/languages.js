@@ -1,5 +1,4 @@
 "use strict";
-//import {Language, Dictionary, Contenent, CheckLocation} from "./typeDefs"
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.LangList = void 0;
 class LangList {
@@ -8,7 +7,8 @@ class LangList {
         this.w3 = this.https + "www.";
         this.glow = this.w3 + "glowonline.org/digital/";
         this.amazing = this.w3 + "amazingfacts.org/";
-        this.hope = this.https + "hopetv.";
+        this.hope = this.https + "hopetv.org/";
+        this.threeabn = this.https + "3abnplus.tv/programs/";
         this.egw = this.https + "egwwritings.org/read?panels=p";
         this.yt = this.w3 + "youtube.com/playlist?list=PL";
         // {country code}_{language code}
@@ -38,13 +38,13 @@ class LangList {
             primary: this.br_pt.primary, alternate: this.w3 + "novotempo.pt",
             check: this.br_pt.check };
         this.fr_fr = { text: "French / Français", icon: "france.png",
-            primary: this.amazing + "fr/accueil", alternate: this.https + "hcf.tv",
+            primary: this.https + "hcf.tv", alternate: this.threeabn + "live-zlkx_icwxme",
             check: CheckLocation.AmazingFacts };
         this.gr_de = { text: "German / Deutsch", icon: "germany.png",
             primary: this.hope + "de", alternate: this.amazing + "de/startseite",
             check: CheckLocation.HopeChannel };
         this.ru_ru = { text: "Russian / Русский", icon: "russia.png",
-            primary: this.amazing + "ru/%d0%b3%d0%bb%d0%b0%d0%b2%d0%bd%d0%b0%d1%8f", alternate: this.hope + "ru",
+            primary: this.hope + "ru", alternate: this.w3 + "3angels.ru/",
             check: CheckLocation.AmazingFacts };
         this.ru_alt = { text: "Altay / Алтай", icon: this.ru_ru.icon,
             primary: this.egw + "12111.2&index=0", alternate: this.ru_ru.alternate,
@@ -273,6 +273,7 @@ LangList.availability = [
     false, // glow
     false, // amazing facts
     false, // hope channel
+    false, // threeabn
     false, // egw
     true, // youtube
 ];

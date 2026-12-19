@@ -1,5 +1,6 @@
-//import {Language, Dictionary, Contenent, CheckLocation} from "./typeDefs"
+import {Language, Dictionary, Contenent} from "./typeDefs"
 
+declare const CheckLocation: typeof import("./typeDefs").CheckLocation
     
 export class LangList
 {

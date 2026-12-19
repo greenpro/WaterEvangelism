@@ -1,5 +1,6 @@
-//import { Utilities } from "./utilities"
-//import {Dictionary, Statistics} from "./typeDefs"
+import type { Dictionary, Statistics } from "./typeDefs"
+
+declare const Utilities: typeof import("./globalFunctions").Utilities
 
 export class Events
 {

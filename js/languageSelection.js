@@ -1,7 +1,4 @@
 "use strict";
-//import { LangList } from "./languages"
-//import { Utilities } from "./globalFunctions"
-//import {Contenent, Language} from "./typeDefs"
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.LanguageSelection = void 0;
 class LanguageSelection {

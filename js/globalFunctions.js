@@ -1,9 +1,4 @@
 "use strict";
-//import {LangList} from "./languages"
-//import {Events} from "./events"
-//import { LangList } from "./languages"
-//import { LanguageSelection } from "./languageSelection"
-//import { Utilities } from "./utilities"
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.Utilities = void 0;
 exports.toggleMenu = toggleMenu;

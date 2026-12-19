@@ -1,9 +1,3 @@
-//import {LangList} from "./languages"
-//import {Events} from "./events"
-//import { LangList } from "./languages"
-//import { LanguageSelection } from "./languageSelection"
-//import { Utilities } from "./utilities"
-
 export class Utilities
 {
     public static sleep = (milliseconds:number) => new Promise(resolve => setTimeout(resolve, milliseconds));
