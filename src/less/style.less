@@ -1,191 +1,19 @@
 @import "standards.less";
+@import "buttons.less";
+@import "containers.less";
+@import "animations.less";
+@import "marginals.less";
 
 html {
     font-family: "Saira", sans-serif;
     background-color: @color_mainBg;
 }
 
-#title {
-    text-align: center;
-    border-width: @border_width;
-    border-radius: @border_radius;
-    border-style: solid;
-    border-color: @color_border;
-    background-color: @color_mottoBg;
-    margin: 10px @margin_side_title;
-    width: @width_title;
-    padding: 0px;
-    font-family: "Gruppo", sans-serif, bold;
-    font-style: normal;
-
-    #main-title {
-        background-color: @color_titleBg;
-        border-width: @border_width_title;
-        border-radius: @border_radius_inner;
-        border-style: solid;
-        border-color: @color_border;
-        padding: @pad_marg_standard;
-        font-size: @font_size_h1;
-    }
-
-    #sub-title {
-        font-size: @font_size_h3;
-        padding: @pad_subtitle;
-    }
-}
-
-#menu-div {
-    position: relative;
-    margin-left: 3%;
-
-    #menu {
-        width: @width_menu;
-        display: none;
-        position: absolute;
-        left: @font_size_h3;
-        top: 10px;
-    }
-
-    #menu-icon {
-        font-size: @font_size_h3;
-        padding-bottom: 10px;
-    }
-
-    #menu-off {
-        width: @width_full;
-        display: none;
-        height: 100%;
-        position: fixed;
-        left: 0px;
-        top: 0px;
-    }
-}
-
-a:active
-a:visited 
-a:hover
-a:link {
-    color: @color_links;
-}
-
-button {
-    width: @width_full;
-    height: line;
-    margin: 0px;
-    font-size: @font_size_h5;
-    border-width: 0px @border_width @border_width @border_width;
-    background-color: @color_buttonBg;
-    border-color: @color_border;
-    color: @color_buttonText;
-    padding: @pad_small;
-    text-align: left;
-}
-.button-top {
-    border-radius: @border_radius @border_radius 0px 0px;
-    border-width: @border_width;
-}
-.button-bottom {
-    border-radius: 0px 0px @border_radius @border_radius;
-}
-.button-stand-alone {
-    border-width: @border_width;
-    border-radius: @border_radius_small;
-    width: fit-content;
-    margin-left: 3%;
-}
-.button-inactive {
-    color: @color_buttonInactiveText;
-    background-color: @color_buttonInactiveBg;
-}
-.button-tabbed {
-    padding-left: 27pt;
-}
-
-.selection {
-    margin: 10px;
-    text-align: center;
-    height: 375px;
-    width: 375px;
-}
-
-.selection-icon {
-    max-width: 300px;
-    max-height: 200px;
-}
-
-.section {
-    background-color: @color_sectionBg;
-    border-color: @color_border;
-    border-style: solid;
-    border-width: @border_width;
-    border-radius: @border_radius;
-    padding: @pad_marg_standard;
-    margin: 0px 3% 40px 3%;
-    font-size: 20pt;
-    align-items: center;
-
-    .section-title {
-        background-color: @color_sectionTitle;
-        border-width: @border_width_title;
-        border-radius: @border_radius_inner;
-        border-style: solid;
-        border-color: @color_border;
-        margin: -@pad_marg_standard -@pad_marg_standard @pad_marg_standard -@pad_marg_standard;
-        padding: 20px;
-        text-align: center;
-        font-size: @font_size_h2;
-    }
-
-    .section-footer {
-        background-color: @color_sectionFooter;
-        border-width: @border_width_footer;
-        border-radius: @border_radius_inner;
-        border-style: solid;
-        border-color: @color_border;
-        margin: @pad_marg_standard -@pad_marg_standard -@pad_marg_standard -@pad_marg_standard;
-        padding: 20px;
-        font-size: @font_size_h6;
-    }
-}
-
-footer {
-    color: @color_footer;
-    margin-top: 45px;
-    width: @width_full; 
-}
-
 ul{
     li {
         list-style-image: url("../waterbottle.png");
-        margin-bottom: 15px;
-        font-size: 30px;
-        margin-left: 15px;
+        margin-bottom: @font_size_h4;
+        font-size: @font_size_h3;
+        margin-left: @font_size_h4;
     }
-}
-
-.flex-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-}
-
-.fa-caret-down,
-.fa-caret-up {
-    margin-left: 20px;
-}
-
-.dropdown-rotate-down,
-.dropdown-rotate-up {
-    display: inline-block;
-    transform-origin: center;
-    transition: transform 0.5s ease;
-}
-
-.dropdown-rotate-down {
-    transform: rotateZ(0deg);
-}
-
-.dropdown-rotate-up {
-    transform: rotateZ(180deg);
 }

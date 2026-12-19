@@ -1,0 +1,41 @@
+@import "standards.less";
+
+a:active
+a:visited 
+a:hover
+a:link {
+    color: @color_links;
+}
+
+button {
+    width: @width_full;
+    height: line;
+    margin: 0px;
+    font-size: @font_size_h5;
+    border-width: 0px @border_width @border_width @border_width;
+    background-color: @color_buttonBg;
+    border-color: @color_border;
+    color: @color_buttonText;
+    padding: @pad_small;
+    text-align: left;
+}
+.button-top {
+    border-radius: @border_radius @border_radius 0px 0px;
+    border-width: @border_width;
+}
+.button-bottom {
+    border-radius: 0px 0px @border_radius @border_radius;
+}
+.button-stand-alone {
+    border-width: @border_width;
+    border-radius: @border_radius_small;
+    width: fit-content;
+    margin-left: 3%;
+}
+.button-inactive {
+    color: @color_buttonInactiveText;
+    background-color: @color_buttonInactiveBg;
+}
+.button-tabbed {
+    padding-left: 27pt;
+}

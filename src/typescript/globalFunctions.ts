@@ -17,9 +17,24 @@ export function toggleMenu()
     var menu = document.getElementById("menu")
     var menuOff = document.getElementById("menu-off")
 
-    if (menu && menuOff && menu.style.display === "block")
+    if (menu && menuOff && menu.classList.contains("menu-closing"))
     {
-        menu.style.display = "none"
+        menu.classList.remove("menu-closing")
+        menu.onanimationend = null
+        menuOff.style.display = "block"
+    }
+    else if (menu && menuOff && menu.style.display === "block")
+    {
+        const closingMenu = menu
+        menu.onanimationend = (event) =>
+        {
+            if (event.animationName === "menu-collapse")
+            {
+                closingMenu.style.display = "none"
+                closingMenu.classList.remove("menu-closing")
+            }
+        }
+        menu.classList.add("menu-closing")
         menuOff.style.display = "none"
     }
     else if (menu && menuOff)

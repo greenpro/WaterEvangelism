@@ -1,0 +1,54 @@
+#title {
+  text-align: center;
+  border-width: 4px;
+  border-radius: 30px;
+  border-style: solid;
+  border-color: #000000;
+  background-color: #FFDE95;
+  margin: 10px 10%;
+  width: 80%;
+  padding: 0px;
+  font-family: "Gruppo", sans-serif, bold;
+  font-style: normal;
+}
+#title #main-title {
+  background-color: #40DFAF;
+  border-width: 0px 0px 4px 0px;
+  border-radius: 26px;
+  border-style: solid;
+  border-color: #000000;
+  padding: 30px;
+  font-size: 60pt;
+}
+#title #sub-title {
+  font-size: 30pt;
+  padding: 10px;
+}
+#menu-div {
+  position: relative;
+  margin-left: 3%;
+}
+#menu-div #menu {
+  width: 30%;
+  display: none;
+  position: absolute;
+  left: 30pt;
+  top: 10px;
+}
+#menu-div #menu-icon {
+  font-size: 30pt;
+  padding-bottom: 10px;
+}
+#menu-div #menu-off {
+  width: 100%;
+  display: none;
+  height: 100%;
+  position: fixed;
+  left: 0px;
+  top: 0px;
+}
+footer {
+  color: #FFFFFF;
+  margin-top: 45px;
+  width: 100%;
+}

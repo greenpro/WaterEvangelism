@@ -1,0 +1,63 @@
+@import "standards.less";
+
+#title {
+    text-align: center;
+    border-width: @border_width;
+    border-radius: @border_radius;
+    border-style: solid;
+    border-color: @color_border;
+    background-color: @color_mottoBg;
+    margin: 10px @margin_side_title;
+    width: @width_title;
+    padding: 0px;
+    font-family: "Gruppo", sans-serif, bold;
+    font-style: normal;
+
+    #main-title {
+        background-color: @color_titleBg;
+        border-width: @border_width_title;
+        border-radius: @border_radius_inner;
+        border-style: solid;
+        border-color: @color_border;
+        padding: @pad_marg_standard;
+        font-size: @font_size_h1;
+    }
+
+    #sub-title {
+        font-size: @font_size_h3;
+        padding: @pad_subtitle;
+    }
+}
+
+#menu-div {
+    position: relative;
+    margin-left: 3%;
+
+    #menu {
+        width: @width_menu;
+        display: none;
+        position: absolute;
+        left: @font_size_h3;
+        top: 10px;
+    }
+
+    #menu-icon {
+        font-size: @font_size_h3;
+        padding-bottom: 10px;
+    }
+
+    #menu-off {
+        width: @width_full;
+        display: none;
+        height: 100%;
+        position: fixed;
+        left: 0px;
+        top: 0px;
+    }
+}
+
+footer {
+    color: @color_footer;
+    margin-top: 45px;
+    width: @width_full; 
+}

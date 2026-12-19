@@ -1,4 +1,63 @@
-@import "style.less";
+@import "standards.less";
+
+.selection {
+    margin: 10px;
+    text-align: center;
+    height: 375px;
+    width: 375px;
+}
+
+.selection-icon {
+    max-width: 300px;
+    max-height: 200px;
+}
+
+.section {
+    background-color: @color_sectionBg;
+    border-color: @color_border;
+    border-style: solid;
+    border-width: @border_width;
+    border-radius: @border_radius;
+    padding: @pad_marg_standard;
+    margin: 0px 3% 40px 3%;
+    font-size: 20pt;
+    align-items: center;
+
+    .section-title {
+        background-color: @color_sectionTitle;
+        border-width: @border_width_title;
+        border-radius: @border_radius_inner;
+        border-style: solid;
+        border-color: @color_border;
+        margin: -@pad_marg_standard -@pad_marg_standard @pad_marg_standard -@pad_marg_standard;
+        padding: 20px;
+        text-align: center;
+        font-size: @font_size_h2;
+    }
+
+    .section-footer {
+        background-color: @color_sectionFooter;
+        border-width: @border_width_footer;
+        border-radius: @border_radius_inner;
+        border-style: solid;
+        border-color: @color_border;
+        margin: @pad_marg_standard -@pad_marg_standard -@pad_marg_standard -@pad_marg_standard;
+        padding: 20px;
+        font-size: @font_size_h6;
+    }
+}
+
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.fa-caret-down,
+.fa-caret-up {
+    margin-left: 20px;
+}
 
 .event {
     width: 325px;

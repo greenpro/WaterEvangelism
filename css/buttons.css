@@ -1,0 +1,35 @@
+a:active a:visited a:hover a:link {
+  color: #000000;
+}
+button {
+  width: 100%;
+  height: line;
+  margin: 0px;
+  font-size: 15pt;
+  border-width: 0px 4px 4px 4px;
+  background-color: #F88747;
+  border-color: #000000;
+  color: #000000;
+  padding: 10pt;
+  text-align: left;
+}
+.button-top {
+  border-radius: 30px 30px 0px 0px;
+  border-width: 4px;
+}
+.button-bottom {
+  border-radius: 0px 0px 30px 30px;
+}
+.button-stand-alone {
+  border-width: 4px;
+  border-radius: 15px;
+  width: fit-content;
+  margin-left: 3%;
+}
+.button-inactive {
+  color: #888888;
+  background-color: #FFB777;
+}
+.button-tabbed {
+  padding-left: 27pt;
+}
