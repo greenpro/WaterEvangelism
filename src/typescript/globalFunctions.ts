@@ -179,7 +179,7 @@ async function initWaveCanvas()
 initWaveCanvas()
 
 // support chat
-var _support = _support || { 'ui': {}, 'user': {} };
+var _support : any = _support || { 'ui': {}, 'user': {} };
 
 _support['account'] = '37857738-2260-11f1-86ed-7cd30aca5428';
 _support['ui']['contactMode'] = 'mixed';

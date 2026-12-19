@@ -1,5 +1,8 @@
 {
   "dependencies": {
     "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/google.maps": "^3.67.1"
   }
 }

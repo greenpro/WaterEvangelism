@@ -17,7 +17,7 @@
         {
             "label": "minify js",
             "type": "shell",
-            "command": "for f in js/*.js; do uglifyjs $f -o $f -m --no-annotations; done",
+            "command": "for f in js/*.js; do uglifyjs -o \"$f\" -m --no-annotations < \"$f\" || exit; done",
             "options": {
             },
             "problemMatcher": [],
@@ -29,7 +29,7 @@
         {
             "label": "Build Less",
             "type": "shell",
-            "command": "for f in src/less/*.less; do short=${f##*/}; short=${short%.less}; lessc $f css/$short.css; done",
+            "command": "for f in src/less/*.less; do short=${f##*/}; short=${short%.less}; lessc \"$f\" \"css/$short.css\" || exit; done",
             "options": {
             },
             "problemMatcher": ["$lessc"],
@@ -41,7 +41,7 @@
         {
             "label": "minify css",
             "type": "shell",
-            "command": "for f in css/*.css; do uglifycss $f --output $f; done",
+            "command": "for f in css/*.css; do uglifycss \"$f\" --output \"$f\" || exit; done",
             "options": {
             },
             "problemMatcher": [],
@@ -53,6 +53,7 @@
         {
             "label": "Build All",
             "dependsOn": ["Build Typescript", "minify js", "Build Less", "minify css"],
+            "dependsOrder": "sequence",
             "group": {
                 "kind": "build",
                 "isDefault": true

@@ -1,3 +1,5 @@
+/// <reference types="google.maps" />
+
 async function mapInit(): Promise<void> {
     // Request the needed libraries.
     const [{ AdvancedMarkerElement }] = await Promise.all([
@@ -6,7 +8,7 @@ async function mapInit(): Promise<void> {
     ]);
 
     // Get the gmp-map element.
-    const mapElement = document.querySelector('gmp-map')!;
+    const mapElement = document.querySelector<google.maps.MapElement>('gmp-map')!;
 
     // Get the inner map.
     const innerMap = mapElement.innerMap;

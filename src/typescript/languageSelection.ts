@@ -12,7 +12,7 @@ export class LanguageSelection
     }
 
 
-    private langList: LangList
+    private langList
 
 
     private redirect(language: Language): string

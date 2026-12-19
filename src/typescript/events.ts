@@ -5,7 +5,7 @@ declare const Utilities: typeof import("./globalFunctions").Utilities
 export class Events
 {
     private distributions: Dictionary<Statistics> = {
-        "total": { // May 15 - Oct 8, 2026 
+        "total": { // May 15, 2026 - Oct 8, 2026 
             name:       "",
             icon:       "",
             bottles:    12696,
