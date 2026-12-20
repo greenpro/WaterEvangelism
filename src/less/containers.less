@@ -13,14 +13,14 @@
 }
 
 .section {
-    background-color: @color_sectionBg;
+    background-color: @color_sectionBg1;
     border-color: @color_border;
     border-style: solid;
     border-width: @border_width;
     border-radius: @border_radius;
     padding: @pad_marg_standard;
     margin: 0px 3% 40px 3%;
-    font-size: 20pt;
+    font-size: @font_size_5;
     align-items: center;
     position: relative;
     isolation: isolate;
@@ -34,7 +34,7 @@
         margin: -@pad_marg_standard -@pad_marg_standard @pad_marg_standard -@pad_marg_standard;
         padding: 20px;
         text-align: center;
-        font-size: @font_size_h2;
+        font-size: @font_size_2;
     }
 
     .section-footer {
@@ -45,7 +45,7 @@
         border-color: @color_border;
         margin: @pad_marg_standard -@pad_marg_standard -@pad_marg_standard -@pad_marg_standard;
         padding: 20px;
-        font-size: @font_size_h6;
+        font-size: @font_size_7;
     }
 
     .wave-canvas {
@@ -54,8 +54,8 @@
         top: 0;
         left: 0;
         border-radius: @border_radius_inner;
-        height: 100%;
-        width: 100%;
+        height: @height_full;
+        width: @width_full;
     }
 }
 
@@ -92,7 +92,7 @@
     }
 
     .section-title {
-        font-size: @font_size_h4;
+        font-size: @font_size_4;
     }
 }
 
@@ -121,7 +121,7 @@
     overflow: hidden;
     border-radius: @border_radius_inner;
     border: @border_width solid @color_border;
-    background-color: @color_sectionBg;
+    background-color: @color_sectionBg1;
     margin: 0px 3% 40px 3%;
 
     &::before,
@@ -137,12 +137,12 @@
 
     &::before {
         top: 0;
-        background: linear-gradient(to bottom, @color_sectionBg, fade(@color_sectionBg, 0%));
+        background: linear-gradient(to bottom, @color_sectionBg1, fade(@color_sectionBg1, 0%));
     }
 
     &::after {
         bottom: 0;
-        background: linear-gradient(to top, @color_sectionBg, fade(@color_sectionBg, 0%));
+        background: linear-gradient(to top, @color_sectionBg1, fade(@color_sectionBg1, 0%));
     }
 }
 
@@ -174,5 +174,14 @@
 
     .num-num {
         text-align: left;
+    }
+}
+
+ul{
+    li {
+        list-style-image: url("../waterbottle.png");
+        margin-bottom: @font_size_4;
+        font-size: @font_size_4;
+        margin-left: @font_size_4;
     }
 }
